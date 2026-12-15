@@ -16,6 +16,8 @@ M.Sc. Computer Science student at **TU Berlin** (graduating 2026), looking for a
 | [web-tracker-reproducibility](https://github.com/hongzhewenbo1/web-tracker-reproducibility) | Meta-study: can 37 published web-tracker classifiers be reproduced? Docker pipelines for AdGraph, Percival, CookieGraph | Docker, Python, ML, web privacy |
 | [wasm-mpd-parser-benchmark](https://github.com/hongzhewenbo1/wasm-mpd-parser-benchmark) | WebAssembly (Rust, C++) vs. JavaScript for MPEG-DASH manifest parsing, incl. Smart TV | C++, Emscripten, Rust, JavaScript |
 | [esg-reporting-chatbot](https://github.com/hongzhewenbo1/esg-reporting-chatbot) | RAG chatbot for ESG reporting with Deloitte (summary only, code confidential) | Python, AWS Bedrock, OpenSearch |
+| [zkp-privacy-authentication](https://github.com/hongzhewenbo1/zkp-privacy-authentication) | Seminar: prove "age ≥ 18" without revealing the age – zero-knowledge prototype on secp256k1 | Python, Schnorr, Pedersen commitments |
+| [malicious-token-detection](https://github.com/hongzhewenbo1/malicious-token-detection) | Seminar: detecting scam token contracts (hidden mint, honeypot, unbounded fees) in Solidity | Python, Solidity, logistic regression |
 | [job-hunt-dashboard](https://github.com/hongzhewenbo1/job-hunt-dashboard) | My own job-search tool: job list, tracker, cover-letter generator | React, TypeScript, Vite |
 
 **Tech:** Python · Java · Kotlin · C/C++ · JavaScript/TypeScript · TensorFlow · LLMs · AWS · Docker · Git · Linux · ROS
