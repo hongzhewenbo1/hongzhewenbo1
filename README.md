@@ -1,0 +1,20 @@
+### Hi, I'm Hongzhe Wang 👋
+
+M.Sc. Computer Science student at **TU Berlin** (graduating 2026), looking for a full-time role in Germany – software & AI engineering, IT security or technical product roles.
+
+- 🎙️ Master's thesis at **Fraunhofer FOKUS**: benchmarking emotional text-to-speech and speech-to-text models for an emotion-aware voice agent
+- 🔍 Main author of a reproducibility study of ML-based web-tracker classifiers (web privacy & security)
+- 🌍 German, English, Chinese – I enjoy working between technical teams and people
+
+**Selected projects**
+
+| Project | What | Tech |
+|---|---|---|
+| [walking-standing-classification](https://github.com/hongzhewenbo1/walking-standing-classification) | Real-time activity recognition on Android (DCAITI), validation accuracy 76 % → 94 % | Python, TensorFlow, Keras Tuner, TFLite, Kotlin |
+| [green-streaming](https://github.com/hongzhewenbo1/green-streaming) | Video player that adapts bitrate and brightness to ambient light | Kotlin, ExoPlayer, MPEG-DASH, ffmpeg, Docker |
+| [ros-vehicle-sensor-simulation](https://github.com/hongzhewenbo1/ros-vehicle-sensor-simulation) | Bachelor's thesis: web UI for vehicle sensor placement in a ROS/Gazebo simulation | ROS, Gazebo, Python, JavaScript |
+| [job-hunt-dashboard](https://github.com/hongzhewenbo1/job-hunt-dashboard) | My own job-search tool: job list, tracker, cover-letter generator | React, TypeScript, Vite |
+
+**Tech:** Python · Java · Kotlin · C/C++ · JavaScript/TypeScript · TensorFlow · LLMs · AWS · Docker · Git · Linux · ROS
+
+📫 [LinkedIn](https://www.linkedin.com/in/wanghongzhe)
